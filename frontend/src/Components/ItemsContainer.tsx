@@ -7,6 +7,8 @@ export default function ItemsContainer({
   itemsQuantity,
   handleAdjustQuantityCounter,
   handleAddToCheckout,
+  handleDeleteItems,
+  handleEditItem,
 }: ItemsContainerProps) {
   return (
     <div className="ItemsContainer">
@@ -22,6 +24,8 @@ export default function ItemsContainer({
             remainQuantity={itemQuantityObj.remainQuantity}
             handleAdjustQuantityCounter={handleAdjustQuantityCounter}
             handleAddToCheckout={handleAddToCheckout}
+            handleDeleteItem={handleDeleteItems}
+            handleEditItem={handleEditItem}
           />
         );
       })}
